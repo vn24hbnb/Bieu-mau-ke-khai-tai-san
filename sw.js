@@ -1,6 +1,6 @@
 /* Service worker của bản web Kê khai TSTN. Chỉ đọc/ghi bộ nhớ đệm của chính trang này; không gọi mạng nào khác, không phân tích, không theo dõi. */
 'use strict';
-var BO_NHO = 'kktn-web-c20230b64ac845a1';
+var BO_NHO = 'kktn-web-33c659e2fe1d31c9';
 var TAI_NGUYEN = ["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","icon-512-maskable.png","apple-touch-icon.png"];
 
 self.addEventListener('install', function (e) {
